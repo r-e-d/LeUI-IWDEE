@@ -14,6 +14,7 @@ BEGIN @10000
 
 	COPY ~LeUI-IWDEE/copy/UI.menu~ ~override~
 	COPY ~LeUI-IWDEE/copy/M_STYLES.lua~ ~override~
+	COPY ~LeUI-IWDEE/copy/M_LEUI.lua~ ~override~
 	COPY ~LeUI-IWDEE/copy/box3.PVRZ~ ~override~
 	COPY ~LeUI-IWDEE/copy/box8.PVRZ~ ~override~
 	COPY ~LeUI-IWDEE/copy/INITIALS.BAM~ ~override~
